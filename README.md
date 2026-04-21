@@ -1,3 +1,3 @@
-Completed instructions written here:
-[https://github.com/jspacco/pac3man/tree/master/search#Introduction]
-[https://github.com/jspacco/pac3man/tree/master/search#-welcome-to-pacman]
+Completing Introduction and Welcome to PacMan:
+[https://github.com/jspacco/pac3man/tree/master/search]
+[https://github.com/jspacco/pac3man/tree/master/search]
